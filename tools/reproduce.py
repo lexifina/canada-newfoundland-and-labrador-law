@@ -615,8 +615,7 @@ Everything below is done by `build.py`, deterministically.
 
 ## What an AI model did
 
-This repository was built on {today} in **Claude Code**, Anthropic's coding tool, by the model **Claude Opus 5.5**
-(model id `claude-opus-5-5`), working from briefs by the user at Lexifina; the regulations were added on 2026-10-29.
+This repository was built on {today} by an AI model, working from briefs by the user at Lexifina; the regulations were added on 2026-10-29.
 
 The model researched the source, wrote all the code and documentation (`manifest.py`, `cachelib.py`, `blocks.py`,
 `nlread.py`, `regread.py`, `rules.py`, `build.py`, `reproduce.py`, `check_repo.py`, `check_letters.py`, `checks.py`,
