@@ -33,7 +33,7 @@
   },
   "tool": "tools/in_force_on.py",
   "citation": {
-    "file": "((?:RSNL|SNL)[0-9]{4}-c[A-Z0-9.-]+|regulations/[A-Za-z0-9.-]+)/s([0-9]+(?:\\.[0-9]+)*)\\.md",
+    "file": "(?:.+/)?((?:RSNL|SNL)[0-9]{4}-c[A-Z0-9.-]+|regulations/[A-Za-z0-9.-]+)/s([0-9]+(?:\\.[0-9]+)*)\\.md",
     "cites": "([Ss]ections?|[Ss]ubsections?|[Pp]aragraphs?|ss?\\.) ?{n}([^0-9.]|\\.[^0-9]|$)"
   },
   "path_pattern": "<chapter citation, e.g. SNL2015-cA-1.2 or RSNL1990-cH-3>/s<section>.md; front.md (title, chapter, long title, assent, enacting words); preamble.md; schedule-<x>.md; form-<x>.md; regulations/<regulation number, e.g. NLR-45-15, CNLR-1151-96 or NfldReg-11-98>/s<section>.md (front.md: number, title, filing, authority)",

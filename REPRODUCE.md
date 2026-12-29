@@ -68,7 +68,7 @@ are left out, each with its reason, in `data/left-out.csv` (9 whole acts, 5 whol
    - pass: no merge commits: 0 merges on all branches
    - pass: dates in order, none in the future: 5029 commits on main; 0 In-force and 0 commit times going backwards; 0 after 2026-10-29
    - pass: no carriage returns in commit messages: 0 CRs
-   - pass: on-date tool against the tags: 142 queries on 7 provisions (SNL2015-cA-1.2/s2.md, RSNL1990-cH-3/s2.md, RSNL1990-cL-2/s1.md, regulations/NLR-45-15/s2.md, regulations/NLR-11-07/s2.md, regulations/id-rc86rules/s1.01.md, regulations/NLR-52-26/s2.md), 0 wrong
+   - pass: on-date tool against the tags: 142 queries on 7 provisions (snl/2015/A-1.2/s2.md, rsnl/1990/H-3/s2.md, rsnl/1990/L-2/s1.md, nlr/2015/45/s2.md, regulations/NLR-11-07/s2.md, regulations/1986/id-rc86rules/s1.01.md, nlr/2026/52/s2.md), 0 wrong
 5. `build.py --verify-rebuild` built the repository again from the same pages into a temporary folder: identical: the last law commit `1a7fcd73f5a060bab62c832f498684df0667d7c0` and all 5915 tags had the same hashes in both builds.
 6. The build was run once more to write these results into this file.
 
@@ -90,7 +90,7 @@ Everything below is done by `build.py`, deterministically.
   split. Each unit is a file named by its section number (`s5.1.md`), `front.md`, `preamble.md`, or the schedule's or
   form's label (`schedule-a.md`); a second unit with the same name (an agreement with its own sections, in a schedule)
   is `s1-2.md`; a unit with no number is `other.md`. Paragraphs are separated by blank lines.
-- **Folders.** The chapter citation the latest page prints (`SNL2015 CHAPTER A-1.2` is `SNL2015-cA-1.2/`).
+- **Folders.** The chapter citation the latest page prints (`SNL2015 CHAPTER A-1.2` is `snl/2015/A-1.2/`).
 - **First days.** For each point-in-time version: the first day the page gives, if it is not after its last day;
   otherwise the index's (1195 versions from the page, 103 from the index). The last day: whichever
   of the page, the index label and the file name agree (two of three), else the page's. Versions are ordered by first

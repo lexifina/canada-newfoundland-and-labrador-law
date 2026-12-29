@@ -19,8 +19,8 @@ RSNL1990 cS-26, s. 11(2)); see [Licence](#licence).
 | --- | --- |
 | What did s. 2 of the Access to Information and Protection of Privacy Act, 2015 say on 1 January 2020? | `python tools/in_force_on.py 2020-01-01 SNL2015-cA-1.2 2` |
 | The whole Highway Traffic Act as it stood on 1 July 2015 | `python tools/in_force_on.py 2015-07-01 RSNL1990-cH-3` |
-| Which law wrote each line of a section? | `git blame RSNL1990-cH-3/s2.md` |
-| Every change to a section, with the law and the day | `git log --follow RSNL1990-cH-3/s2.md` |
+| Which law wrote each line of a section? | `git blame rsnl/1990/H-3/s2.md` |
+| Every change to a section, with the law and the day | `git log --follow rsnl/1990/H-3/s2.md` |
 | Everything one law changed, in every act | `git log --author="SNL2017 c10"` (or the tag `law/snl2017-c10`) |
 | What changed in an act on one day | `git show --stat RSNL1990-cH-3/2019-04-02` |
 | A regulation's section on a day | `python tools/in_force_on.py 2020-01-01 regulations/NLR-45-15 2` |
@@ -65,8 +65,8 @@ other 67 removals are the publisher's.
 ## The regulations
 
 The consolidated regulations are in [`regulations/`](regulations), one folder per regulation named by its number:
-`regulations/NLR-45-15/` (Newfoundland and Labrador Regulation 45/15, from 2002), `regulations/NfldReg-11-98/`
-(Newfoundland Regulation 11/98, before 2002), `regulations/CNLR-1151-96/` (the Consolidated Newfoundland and Labrador
+`nlr/2015/45/` (Newfoundland and Labrador Regulation 45/15, from 2002), `regulations/NfldReg-11-98/`
+(Newfoundland Regulation 11/98, before 2002), `cnlr/1996/1151/` (the Consolidated Newfoundland and Labrador
 Regulations of 1996); 7 have no number on the site, or share one, and are named with the site's file name.
 Their pages are printed like the statutes' (a history note under every section), so they are read, dated and
 credited by the same rules. Their history notes cite amending regulations (`53/23 s2` is `NLR 53/23`) and acts
@@ -86,7 +86,7 @@ day they were filed ("(Filed October 25, 2004)"): they are dated by that day, wi
 own text then says). 731 other regulations have one version only and no first day on the site, and are
 dated 2026-10-29, the day they were retrieved.
 
-The Rules of the Supreme Court, 1986 (`regulations/id-rc86rules/`, SNL1986 c42 Schedule D) are printed as a table of
+The Rules of the Supreme Court, 1986 (`regulations/1986/id-rc86rules/`, SNL1986 c42 Schedule D) are printed as a table of
 contents linking one page per rule: the text is those pages joined in the table's order, as one current version
 (`front.md` the table's head, `rule-01.md` each rule's heading, `s1.01.md`, `s4a.01.md`, `sf37a.02.md` its sections);
 each page is listed as a `Consolidated:` trailer. The forms (PDF files) are not included.
@@ -127,7 +127,7 @@ Blame credits whole paragraphs. A paragraph rewritten by one law and then touche
 
 ## Files
 
-Each act is a folder named by its chapter citation (each regulation one in `regulations/`, above): `SNL2015-cA-1.2/`, `RSNL1990-cH-3/` (two acts on the site share one
+Each act is a folder named by its chapter citation (each regulation one in `regulations/`, above): `snl/2015/A-1.2/`, `rsnl/1990/H-3/` (two acts on the site share one
 citation and carry the site's file name as well; two have none on any page and are named `id-<file name>`). Each section
 is one file, `s2.md`, `s5.1.md`, its paragraphs one per line (a blank line between): the Part and Division headings
 that begin with it, its sidenote, its text, and last its history note. `front.md` holds the chapter citation, title,
