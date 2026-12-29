@@ -1,7 +1,7 @@
 {
 "layout": "<kind>/<year>/<number>",
 "since": "2026-11-10",
-"note": "Act folders before the layout move were named by the act id (slug); paths maps each id to its folder. Ids not placed by the rule keep their folder.",
+"note": "Act folders before the layout move were named by the act id (slug); paths maps each id to its folder. \"place\" gives a new act its folder; an act no rule places is held.",
 "paths": {
 "RSNL1990-cA-11": "rsnl/1990/A-11",
 "RSNL1990-cA-13": "rsnl/1990/A-13",
@@ -417,7 +417,7 @@
 "SNL2024-cN-5.1": "snl/2024/N-5.1",
 "SNL2024-cP-12.3": "snl/2024/P-12.3",
 "id-a22-1": "acts/2021/id-a22-1",
-"id-c37-03": "id-c37-03",
+"id-c37-03": "snl/2020/C-37.03",
 "regulations/CNLR-100-96": "cnlr/1996/100",
 "regulations/CNLR-1000-96": "cnlr/1996/1000",
 "regulations/CNLR-1002-96": "cnlr/1996/1002",
@@ -2107,5 +2107,8 @@
 "regulations/id-rc86rules": "regulations/1986/id-rc86rules",
 "regulations/id-rc980097": "regulations/1998/id-rc980097",
 "regulations/id-rc990061": "regulations/1999/id-rc990061"
-}
+},
+"place": [],
+"unplaced": "hold",
+"extended": "2026-12-29"
 }
